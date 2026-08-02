@@ -1,6 +1,5 @@
 # House-Price-Prediction
 House Price Prediction using Machine Learning with Python and Scikit-learn.
-# House Price Prediction
 
 ## Overview
 This project predicts house prices using machine learning.
